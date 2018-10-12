@@ -1,0 +1,1 @@
+**LifeSkript © Original project by Njol, some fixes by Mirreski and current version by TheDGOfficial.**
