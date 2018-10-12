@@ -58,6 +58,9 @@ function checkText(t: text) :: boolean:
 Addons are plugins depending on Skript, these plugins adds new Events, Conditions, Effects, Expressions or Types to the Skript.
 
 # Tab Key
-Skript uses Tab key rather than code blocks on other programming langues, so you must put a tab after every ":" character in above line. Look at the example code, we put a tab in next line if the above line contains a event, function or condition that ends with ":".
+Skript uses Tab key (the key above Caps Lock) rather than code blocks on other programming langues, so you must put a tab after every ":" character in above line. Look at the example code, we put a tab in next line if the above line contains a event, function or condition that ends with ":".
+
+# No Semi-Colon
+Skript has no semi colons at end of lines. Don't insert it. (Just a remind for peoples from other languages)
 
 **Go to <a href="https://docs.skunity.com/">skUnity documentation</a> for a list of all possible events, conditions, effects etc.**
