@@ -26,7 +26,7 @@ on chat:
   send "hi, %player%!" to player
 ```
 
-The above code basically responds to messages containing "hi". If you want to test above code, just write "hi" or anything contains "hi" to the minecraft chat. Than you have a message in the chat, "hi, <your nickname>!".
+The above code basically responds to messages containing "hi". If you want to test above code, just write "hi" or anything contains "hi" to the minecraft chat. After you write, you should receive a message "hi, <your nickname>!"
 
 ## Conditions
 A condition, is a boolean value (true or false) and used via if, else or else if statements. The if, else and else if statements are checks for conditions and continues code based on condition. The above code, chat example, uses a condition "if message contains" this condition checks if some object contains another object. The object is a string in the above code. A string can be any text.
