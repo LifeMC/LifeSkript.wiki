@@ -10,11 +10,11 @@ https://www.lifemcserver.com/skriptide/skriptJars/legacy/Skript.jar
 
 * ### Skript 1.9-1.12:
 https://www.lifemcserver.com/skriptide/skriptJars/latest/Skript.jar
-(dev37c - bensku)
+(2.3.x latest - bensku)
 
 * ### Skript 1.13+:
 https://www.lifemcserver.com/skriptide/skriptJars/alpha/Skript.jar
-(2.3 - bensku)
+(2.3.x latest - bensku)
 
 ## Addons
 
