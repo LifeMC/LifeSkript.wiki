@@ -31,13 +31,7 @@ If you are sure; then just make your local changes or if you just want to build 
 
 For building the project and get the final JAR file, you can run the build project shortcut on the LifeSkript project root folder. Click two times to file for starting the build. If you setup the maven correctly, the build will start. Unless some of the repositories are down or the project is heavily abandoned, the build will complete successfully after a short period of time.
 
-After the completion of build, the command prompt should be automatically close, if it's don't closed, then press enter. After the completion of build, just open the target folder in the LifeSkript project root folder. It should contain three files:
-
-- Skript-original.jar
-- Skript.jar
-- LifeSkript-VERSION-shaded.jar
-
-Use the last shaded one. First one is the just Skript without any dependency and it's unsupported. The two others are just same. We recommend the shaded one. Copy the your prefence of JAR file to your servers plugins directory and you should be fine.
+After the completion of build, press enter to close the window. Then just open the target folder in the LifeSkript project root folder and copy the Skript.jar JAR file to your servers plugins directory and you should be fine.
 
 ## If you are failing in some step
 
