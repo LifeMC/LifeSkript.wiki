@@ -4,7 +4,7 @@ The current parser of the Skript is written by Njol, probably in 2011. It tries 
 
 There is currently a new parser in development, but it seems a long time required it to complete. You can view the repository of the in-development new parser here: https://github.com/SkriptLang/skript-parser
 
-In the end, recursively calling this method causes performance drop, because java does not have a tail recursion optimization. However, Eclipse OpenJ9 has such optimizations.
+In the end, recursively calling this method causes performance drop, because java does not have a tail recursion optimization. However, <a href="https://www.eclipse.org/openj9/">Eclipse OpenJ9</a> has such optimizations.
 
 In this wiki / guide, we give tips about performance.
 
@@ -32,7 +32,7 @@ For example, if your startup script is "java -jar spigot.jar", change it to "jav
 
 We make edge changes to always improve quality and performance. We are currently working on bytecode optimization with proguard and some skript parser improvements by checking numbers instead of catching and ignoring exceptions.
 
-We recommend using latest Eclipse OpenJ9 JVM (it's java 8 with more performance), latest LifeSkript and latest LifeSpigot for 1.7.10 or latest TacoSpigot for 1.8.8 for best performance. You can also tune your startup arguments to make it performance friendly.
+We recommend using latest <a href="https://www.eclipse.org/openj9/">Eclipse OpenJ9 JVM</a> (it's just java 8 with more performance), latest <a href="https://www.lifemcserver.com/Skript.jar">LifeSkript</a> and latest <a href="https://www.lifemcserver.com/LifeSpigot-SNAPSHOT.jar">LifeSpigot</a> for 1.7.10 or latest <a href="https://www.lifemcserver.com/TacoSpigot.jar">TacoSpigot</a> for 1.8.8 for best performance. You can also tune your startup arguments to make it performance friendly.
 
 Here is the startup arguments we are using currently:
 
