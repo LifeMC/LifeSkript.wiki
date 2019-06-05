@@ -45,7 +45,7 @@ Functions are for naming a code block, turning it to a static named method. For 
 
 ```vb
 on chat:
- if checkText(message):
+ if checkText(message) is true:
   cancel event
   send "don't be argue!" to player
 function checkText(t: text) :: boolean:
