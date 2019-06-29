@@ -28,6 +28,8 @@ Second, you can try the -ea java argument. This argument enables assertions. Ass
 
 For example, if your startup script is "java -jar spigot.jar", change it to "java -ea -jar spigot.jar" for enabling assertions. The point is: you must put the -ea after java and before -jar.
 
+Note: Don't forget to reduce verbosity after you're done with the debugging information, since verbosity levels higher than Normal have different trade-offs about performance and other things.
+
 # Always use latest version of this fork
 
 We make edge changes to always improve quality and performance. We are currently working on bytecode optimization with proguard and some skript parser improvements by checking numbers instead of catching and ignoring exceptions.
