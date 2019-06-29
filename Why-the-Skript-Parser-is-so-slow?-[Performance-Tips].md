@@ -48,7 +48,7 @@ chcp 65001 > nul
 title Server control panel
 :start
 echo Starting the server..
-java -XX:+UnlockExperimentalVMOptions -d64 -server -Xms1M -Xmx3G -XX:+FailOverToOldVerifier -XX:+MaxFDLimit -XX:+RelaxAccessControlCheck -XX:-ScavengeBeforeFullGC -XX:+UseThreadPriorities -XX:-UseAdaptiveSizePolicy -XX:-HeapDumpOnOutOfMemoryError -XX:-UsePerfData -XX:+TieredCompilation -XX:+UseLWPSynchronization -XX:+UseBiasedLocking -XX:+UseFastAccessorMethods -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ParallelRefProcEnabled -XX:+AggressiveOpts -XX:+DisableExplicitGC -Djava.awt.headless=true -Dfile.encoding=UTF-8 -Dsun.jnu.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Duser.language=EN -Duser.country=US -Dpaper.playerconnection.keepalive=120 -Dlog4j.skipJansi=true -Dusing.flags.lifemcserver.com=true -Dusing.lifespigot=true -Dlifespigot.disableUpdater=true -Dskript.disableByteShortFloat=true -jar LifeSpigot.jar -nojline -o false --log-strip-color --log-append=false nogui
+java -XX:+UnlockExperimentalVMOptions -d64 -server -Xms1G -Xmx3G -XX:+FailOverToOldVerifier -XX:+MaxFDLimit -XX:+RelaxAccessControlCheck -XX:-ScavengeBeforeFullGC -XX:+UseThreadPriorities -XX:-UseAdaptiveSizePolicy -XX:+HeapDumpOnOutOfMemoryError -XX:-UsePerfData -XX:+TieredCompilation -XX:+UseLWPSynchronization -XX:+UseBiasedLocking -XX:+UseFastAccessorMethods -XX:+UseG1GC -XX:+UseStringDeduplication -XX:+ParallelRefProcEnabled -XX:+AggressiveOpts -XX:+DisableExplicitGC -Djava.awt.headless=true -Dfile.encoding=UTF-8 -Dsun.jnu.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Duser.language=en -Duser.country=US -Dpaper.playerconnection.keepalive=120 -Dlog4j.skipJansi=true -Dusing.flags.lifemcserver.com=true -Dusing.lifespigot=true -Dlifespigot.disableUpdater=true -Dskript.disableByteShortFloat=true -Dskript.requiredVariableChangesForSave=10000 -Dskript.bufferLength=204800 -Dskript.colorBasedOnLoadTimes=true -Djansi.force=true -Dansi.force=true -jar LifeSpigot.jar -nojline -o false --log-strip-color --log-append=false nogui
 echo Server is stopped!
 del plugins\NoCheatPlus\*.log /q 2> nul
 del plugins\NoCheatPlus\*.lck /q 2> nul
@@ -60,6 +60,12 @@ echo Restarting the server..
 timeout 5 > nul
 goto start
 ```
+
+Note: Don't forget to change LifeSpigot.jar with your server JAR file's name (or location, direct path etc.) and change -Xms1G -Xmx3G for your needs.
+
+For example -Xms1G means the server will use minimum of 1GB, this makes startup faster since it uses already allocated memory before 1GB memory usage is reached. But it makes 1GB of garbage when 1GB is not used.
+
+So don't make this exactly same as -Xmx, also make -Xmx one or two GiB's lower than the total system RAM, to give 1GB or 2GB to system. (Don't do this if you're on Linux as Linux does not uses 1GiB of RAM)
 
 What this script does is: Solves the utf-8 problems, automatically restarts the server in case of a crash, removes temporary files in shutdown, optimizes and tunes the JVM.
 
