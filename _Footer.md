@@ -1,1 +1,1 @@
-**LifeSkript © Original project by Njol, some fixes by Mirreski and current version by TheDGOfficial.**
+**LifeSkript © Original project by Njol, some fixes by Mirreski and this fork is by LifeMC.**
